@@ -163,3 +163,5 @@ coverage/
 *.swp
 *.cache
 *.db
+*.py
+__pycache__/
