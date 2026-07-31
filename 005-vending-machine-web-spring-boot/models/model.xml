@@ -1,0 +1,87 @@
+<root version="0.1.0"
+      cfg_mask_china_mobile="false"
+      data_service="sqlite"
+      name="vending-machine-service"
+      org="example"
+      _module_key="root">
+
+  <vending_machine _name="Vending Machine"
+                   _module="Core"
+                   _module_key="core"
+                   name="Main Machine"
+                   create_time="createTime()"
+                   update_time="updateTime()"
+                   _audit_mask_fields="name"/>
+
+  <order_status _name="Order Status"
+                _module="Core"
+                _module_key="core"
+                vending_machine="vending_machine()"
+                id="id()" name="string()" code="string()"
+                _constant="true" _identifier="code">
+    <_value id="1001" name="Pending" code="PENDING"/>
+    <_value id="1002" name="Paid" code="PAID"/>
+    <_value id="1003" name="Completed" code="COMPLETED"/>
+    <_value id="1004" name="Cancelled" code="CANCELLED"/>
+  </order_status>
+
+  <payment_method _name="Payment Method"
+                  _module="Core"
+                  _module_key="core"
+                  vending_machine="vending_machine()"
+                  id="id()" name="string()" code="string()"
+                  _constant="true" _identifier="code">
+    <_value id="1001" name="Cash" code="CASH"/>
+    <_value id="1002" name="WeChat Pay" code="WECHAT_PAY"/>
+    <_value id="1003" name="Alipay" code="ALIPAY"/>
+  </payment_method>
+
+  <payment_status _name="Payment Status"
+                  _module="Core"
+                  _module_key="core"
+                  vending_machine="vending_machine()"
+                  id="id()" name="string()" code="string()"
+                  _constant="true" _identifier="code">
+    <_value id="1001" name="Unpaid" code="UNPAID"/>
+    <_value id="1002" name="Paid" code="PAID"/>
+    <_value id="1003" name="Refunded" code="REFUNDED"/>
+  </payment_status>
+
+  <product _name="Product"
+           _module="Core"
+           _module_key="core"
+           vending_machine="vending_machine()"
+           name="Cola"
+           price="3.50"
+           stock="100"
+           create_time="createTime()"
+           update_time="updateTime()"/>
+
+  <vending_order _name="Vending Order"
+                 _module="Core"
+                 _module_key="core"
+                 vending_machine="vending_machine()"
+                 status="order_status()"
+                 total_amount="10.50"
+                 create_time="createTime()"
+                 update_time="updateTime()"/>
+
+  <order_payment _name="Order Payment"
+                 _module="Core"
+                 _module_key="core"
+                 vending_order="vending_order()"
+                 payment_method="payment_method()"
+                 status="payment_status()"
+                 amount="10.50"
+                 pay_time="createTime()"/>
+
+  <vending_order_item _name="Vending Order Item"
+                      _module="Core"
+                      _module_key="core"
+                      vending_order="vending_order()"
+                      product="product()"
+                      quantity="3"
+                      price="3.50"
+                      subtotal="10.50"/>
+
+</root>

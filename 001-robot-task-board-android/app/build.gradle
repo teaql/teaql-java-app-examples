@@ -27,7 +27,7 @@ android {
     }
     sourceSets {
         main {
-            java.srcDirs += ['../generate-lib/lib/src/main/java']
+            java.srcDirs += ['../java-lib-core/lib/src/main/java']
         }
     }
     buildFeatures {

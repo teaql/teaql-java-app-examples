@@ -51,7 +51,7 @@ dependencies {
 
 sourceSets {
     main {
-        java.srcDirs("generated-lib/lib/src/main/java")
+        java.srcDirs("java-lib-core/lib/src/main/java")
     }
 }
 

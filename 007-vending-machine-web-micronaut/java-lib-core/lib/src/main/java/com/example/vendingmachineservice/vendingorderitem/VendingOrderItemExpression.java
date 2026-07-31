@@ -1,0 +1,77 @@
+package com.example.vendingmachineservice.vendingorderitem;
+
+import com.example.vendingmachineservice.product.Product;
+import com.example.vendingmachineservice.product.ProductExpression;
+import com.example.vendingmachineservice.vendingorder.VendingOrder;
+import com.example.vendingmachineservice.vendingorder.VendingOrderExpression;
+import io.teaql.core.UserContext;
+import io.teaql.core.value.BaseEntityExpression;
+import io.teaql.core.value.Expression;
+import io.teaql.core.value.ExpressionAdaptor;
+import java.math.BigDecimal;
+import java.util.function.Function;
+
+public class VendingOrderItemExpression<T, E, U extends VendingOrderItem> extends ExpressionAdaptor<T, E, U> implements BaseEntityExpression<T, U> {
+    public VendingOrderItemExpression(Expression<T, U> expression){
+        super(expression);
+    }
+
+    public VendingOrderItemExpression(Expression<T, E> expression, Function<E, U> function){
+        super(expression, function);
+    }
+
+     public VendingOrderItemExpression<T, U, U> updateId(Long id){
+        return new VendingOrderItemExpression(this, $it -> {((VendingOrderItem)$it).__internalSet("id", id); return this;});
+     }
+
+     public VendingOrderItemExpression<T, U, U> save(UserContext userContext){
+        return new VendingOrderItemExpression(this, $it -> ((VendingOrderItem)$it).auditAs("Saved by Expression").save(userContext));
+     }
+
+     public VendingOrderItemExpression<T, U, U> save(String intent, UserContext userContext){
+        return new VendingOrderItemExpression(this, $it -> ((VendingOrderItem)$it).auditAs(intent).save(userContext));
+     }
+
+     public boolean isNull() {
+        return resolve() == null;
+     }
+
+
+    public VendingOrderExpression<T, U, VendingOrder> getVendingOrder(){
+       return new VendingOrderExpression(this, $it ->  ((VendingOrderItem)$it).getVendingOrder());
+    }
+
+    public VendingOrderItemExpression<T, U, U> updateVendingOrder(VendingOrder vendingOrder){
+       return new VendingOrderItemExpression(this, $it ->  ((VendingOrderItem)$it).updateVendingOrder(vendingOrder));
+    }
+
+    public ProductExpression<T, U, Product> getProduct(){
+       return new ProductExpression(this, $it ->  ((VendingOrderItem)$it).getProduct());
+    }
+
+    public VendingOrderItemExpression<T, U, U> updateProduct(Product product){
+       return new VendingOrderItemExpression(this, $it ->  ((VendingOrderItem)$it).updateProduct(product));
+    }
+
+    public Expression<T, Integer> getQuantity(){
+       return apply(VendingOrderItem::getQuantity);
+    }
+    public VendingOrderItemExpression<T, U, U> updateQuantity(Integer quantity){
+       return new VendingOrderItemExpression(this, $it ->  ((VendingOrderItem)$it).updateQuantity(quantity));
+    }
+
+    public Expression<T, BigDecimal> getPrice(){
+       return apply(VendingOrderItem::getPrice);
+    }
+    public VendingOrderItemExpression<T, U, U> updatePrice(BigDecimal price){
+       return new VendingOrderItemExpression(this, $it ->  ((VendingOrderItem)$it).updatePrice(price));
+    }
+
+    public Expression<T, BigDecimal> getSubtotal(){
+       return apply(VendingOrderItem::getSubtotal);
+    }
+    public VendingOrderItemExpression<T, U, U> updateSubtotal(BigDecimal subtotal){
+       return new VendingOrderItemExpression(this, $it ->  ((VendingOrderItem)$it).updateSubtotal(subtotal));
+    }
+
+}
