@@ -9,11 +9,13 @@ import com.example.robottaskboardservice.platform.Platform;
 
 import io.teaql.android.AndroidSqliteDataServiceExecutor;
 import io.teaql.core.UserContext;
-import io.teaql.core.log.CustomLogSink;
 import io.teaql.core.meta.SimpleEntityMetaFactory;
 import io.teaql.dataservice.sql.SqlDataServiceExecutor;
 import io.teaql.runtime.DefaultUserContext;
 import io.teaql.runtime.TeaQLRuntime;
+import io.teaql.runtime.log.CustomLogSink;
+import io.teaql.runtime.log.LogManager;
+import io.teaql.runtime.log.LogSinks;
 
 public class TeaQLManager {
     private static UserContext userContext;
@@ -57,14 +59,15 @@ public class TeaQLManager {
         TeaQLRuntime runtime = new TeaQLRuntime.Builder()
                 .metadata(metaFactory)
                 .dataService("default", dataService)
+                .logSink(LogManager.getInstance())
                 .build();
 
         // 5. Setup UserContext
         DefaultUserContext ctx = new DefaultUserContext(runtime);
-        ctx.registerCustomSink(sink);
+        LogSinks.register(ctx, sink);
 
         // 6. Ensure Schema and Initial Data
-        dataService.ensureSchema(ctx);
+        ctx.ensureSchema();
         initializeDataIfEmpty(ctx);
 
         userContext = ctx;

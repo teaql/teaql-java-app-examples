@@ -140,7 +140,7 @@
     <kotlin-serialization.version>1.11.0</kotlin-serialization.version>
     <kotlin.version>2.3.21</kotlin.version>
     <lettuce.version>7.5.2.RELEASE</lettuce.version>
-    <libversion>0.0.1-SNAPSHOT</libversion>
+    <libversion>0.1.0</libversion>
     <liquibase.version>5.0.3</liquibase.version>
     <log4j2.version>2.25.4</log4j2.version>
     <logback.version>1.5.34</logback.version>
@@ -232,7 +232,7 @@
     <spring-ws.version>5.0.2</spring-ws.version>
     <sqlite-jdbc.version>3.53.2.0</sqlite-jdbc.version>
     <start-class>com.example.vendingmachineservice.App</start-class>
-    <teaql.version>1.515-RELEASE</teaql.version>
+    <teaql.version>1.551-RELEASE</teaql.version>
     <testcontainers-redis-module.version>2.2.4</testcontainers-redis-module.version>
     <testcontainers.version>2.0.5</testcontainers.version>
     <thymeleaf-extras-data-attribute.version>2.0.1</thymeleaf-extras-data-attribute.version>
@@ -9913,13 +9913,13 @@
     <dependency>
       <groupId>io.teaql</groupId>
       <artifactId>teaql-provider-spring-jdbc</artifactId>
-      <version>1.515-RELEASE</version>
+      <version>1.551-RELEASE</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
       <groupId>io.teaql</groupId>
       <artifactId>teaql-data-service-sql</artifactId>
-      <version>1.515-RELEASE</version>
+      <version>1.551-RELEASE</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -9955,7 +9955,7 @@
     <dependency>
       <groupId>com.example</groupId>
       <artifactId>vending-machine-service-core</artifactId>
-      <version>0.0.1-SNAPSHOT</version>
+      <version>0.1.0</version>
       <scope>compile</scope>
     </dependency>
   </dependencies>

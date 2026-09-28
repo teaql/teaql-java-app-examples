@@ -1,6 +1,6 @@
 package com.teaql.taskboard.logic;
 
-import io.teaql.core.log.CustomLogSink;
+import io.teaql.runtime.log.CustomLogSink;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;

@@ -25,7 +25,7 @@ This workspace is the Spring Boot runtime for the TeaQL domain package `com.exam
 - Absolute rule: never use SQL to operate on the database from workspace business code.
 - If a change cannot be implemented with generated TeaQL APIs, stop and report the missing API. Do not work around it with SQL.
 - Use generated TeaQL APIs before writing repository code, DTO mapping, or manual relation loaders.
-- Before writing code against the generated TeaQL library, read the library guide at `../generate-lib/AGENTS.md`. If the library is supplied from a package repository instead of a local generated directory, locate the unpacked dependency sources or published source artifact and read that library's `AGENTS.md` before using its APIs.
+- Before writing code against the generated TeaQL library, inspect its APIs under `java-lib-core/lib/src/main/java`. If the library is supplied from a package repository, inspect its published sources before using its APIs.
 - Do not use other database access technologies from workspace business code. This includes JPA/Hibernate, Spring Data repositories, MyBatis, JDBC templates, jOOQ, QueryDSL, native queries, raw SQL clients, and hand-written DAO layers.
 - Do not add dependencies or helper wrappers that bypass TeaQL for persistence, querying, transactions, relation loading, or DTO mapping.
 

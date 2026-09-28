@@ -84,7 +84,7 @@ public final class DatabaseManager {
             userContext = ctx;
             
             // This replaces the old raw SQL CREATE TABLE
-            dataService.ensureSchema(ctx);
+            ctx.ensureSchema();
         }
         return userContext;
     }

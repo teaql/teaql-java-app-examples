@@ -19,6 +19,7 @@
         <picocli.version>4.7.6</picocli.version>
         <jackson.version>2.17.0</jackson.version>
         <mainClass>io.teaql.worldcup.Wc2026Cli</mainClass>
+        <teaql.version>1.551-RELEASE</teaql.version>
     </properties>
 
     <dependencies>
@@ -52,14 +53,14 @@
         <dependency>
       <groupId>com.example</groupId>
       <artifactId>fifa-world-cup-2026-service-core</artifactId>
-      <version>1.0.0-SNAPSHOT</version>
+      <version>0.1.0</version>
     </dependency>
 
     <!-- For standalone TeaQL runtime initialization -->
     <dependency>
       <groupId>io.teaql</groupId>
       <artifactId>teaql-provider-jdbc</artifactId>
-      <version>1.504-RELEASE</version>
+      <version>${teaql.version}</version>
     </dependency>
 
         <!-- Silence SLF4J warnings in CLI output -->

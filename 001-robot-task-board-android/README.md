@@ -33,7 +33,7 @@ Currently, the total number of lines for all business logic and UI layouts in th
 
 ## Core Business Scenarios and Code Examples
 
-By leveraging strongly-typed generated Java APIs (located in `generate-lib`), we eliminate error-prone spaghetti code. All queries, value assignments, and log instrumentations are strictly safeguarded by the compiler.
+By leveraging strongly-typed generated Java APIs (located in `java-lib-core`), we eliminate error-prone spaghetti code. All queries, value assignments, and log instrumentations are strictly safeguarded by the compiler.
 
 ### 1. Create Object and Persist (Create)
 Since we have enforced strict constraints on constant fields in the metadata, we assign values by calling methods like `updateStatusToTodo()`, and direct assignments via `updateStatus(status)` are prohibited. Furthermore, when saving, the **trinity audit log intent (`auditAs`) must be specified**, otherwise calling `save()` is forbidden.

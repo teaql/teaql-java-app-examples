@@ -25,16 +25,16 @@ dependencies {
     implementation(compose.desktop.currentOs)
     
     // Depend on our generated TeaQL core and local app logic!
-    implementation("io.teaql:teaql-core:1.515-RELEASE")
-    implementation("io.teaql:teaql-sqlite:1.515-RELEASE")
-    implementation("io.teaql:teaql-sql-portable:1.515-RELEASE")
-    implementation("io.teaql:teaql-provider-jdbc:1.515-RELEASE")
+    implementation("io.teaql:teaql-core:1.551-RELEASE")
+    implementation("io.teaql:teaql-sqlite:1.551-RELEASE")
+    implementation("io.teaql:teaql-sql-portable:1.551-RELEASE")
+    implementation("io.teaql:teaql-provider-jdbc:1.551-RELEASE")
     implementation("org.xerial:sqlite-jdbc:3.45.2.0")
-    implementation("io.teaql:teaql-data-service-sql:1.515-RELEASE")
-    implementation("io.teaql:teaql-postgres:1.515-RELEASE")
-    implementation("io.teaql:teaql-mysql:1.515-RELEASE")
-    implementation("io.teaql:teaql-dm8:1.515-RELEASE")
-    implementation("io.teaql:teaql-oracle:1.515-RELEASE")
+    implementation("io.teaql:teaql-data-service-sql:1.551-RELEASE")
+    implementation("io.teaql:teaql-postgres:1.551-RELEASE")
+    implementation("io.teaql:teaql-mysql:1.551-RELEASE")
+    implementation("io.teaql:teaql-dm8:1.551-RELEASE")
+    implementation("io.teaql:teaql-oracle:1.551-RELEASE")
     
     // For Integration Tests with PostgreSQL, MySQL, DM8 & Oracle
     implementation("org.postgresql:postgresql:42.6.0")
