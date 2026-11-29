@@ -1,0 +1,62 @@
+{
+  "generator": {
+    "serverVersion": "20261125.093348",
+    "sourceCommit": "2940d69e8cc4c683970ec7241db4b698ad042efa",
+    "target": "java-app-console"
+  },
+  "modelSha256": "b83c6bb34b014f90582d54262c9b68f44c7c759bb76748bc838a0ef9f1e937d5",
+  "workspaceArchiveSha256": "100c8b8d4aae15dccd5d7fa86eee9b638cab03bde7eababbab653deadb573b22",
+  "generatedLibraryFiles": {
+    "pom.xml": "adf1fa4fedf5e303056dfa72876e1ff22576d6170b66e45c464caffc24e6bc24",
+    "src/main/java/com/teaql/ordertenantsubqueries/BaseServiceConfiguration.java": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/main/java/com/teaql/ordertenantsubqueries/Checkers.java": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/main/java/com/teaql/ordertenantsubqueries/Constants.java": "acf548b5ad0ffff3465d148e31544f1e311f050a2d5c4a42ea33e1016ae93595",
+    "src/main/java/com/teaql/ordertenantsubqueries/E.java": "4c9acf7023952f612771af27cbca82e8f2d4e16720cab7d8e48011bb71366c5e",
+    "src/main/java/com/teaql/ordertenantsubqueries/EntityMetaRegistry.java": "665d510bfb3aab5a52f2f2e892f064cfcc32d15794127fe396b0ebd4a1f801f3",
+    "src/main/java/com/teaql/ordertenantsubqueries/GeneratedRuntimeModule.java": "9abd434cda3610bdaa8d93baadaa6a3404492658b83a863cd399ee1974b40ccf",
+    "src/main/java/com/teaql/ordertenantsubqueries/OrderTenantSubqueriesUserContext.java": "176c4bab639a6b0268f48e328b07ecc04249a993645e6f96fddcd66ad9f39bdb",
+    "src/main/java/com/teaql/ordertenantsubqueries/Q.java": "fb70bff49291d1f69697879686e06614455cf84956c4b0f1227cfee6e8f94fb6",
+    "src/main/java/com/teaql/ordertenantsubqueries/Repositories.java": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/main/java/com/teaql/ordertenantsubqueries/commerceplatform/CommercePlatform.java": "8bb38ccc572405ccefba87526f50c2c3b55712f8ec6e0afb69fe5b8dfd637a53",
+    "src/main/java/com/teaql/ordertenantsubqueries/commerceplatform/CommercePlatformChecker.java": "74ba0135a62e39b5d460096a0bf2ca8a4895f44af0fa5131b643eb71c17765c7",
+    "src/main/java/com/teaql/ordertenantsubqueries/commerceplatform/CommercePlatformExpression.java": "4dd769d85d7024fefb25d75cb5bb1109103ab4188e10a13ac5ebdc65c35115a0",
+    "src/main/java/com/teaql/ordertenantsubqueries/commerceplatform/CommercePlatformListExpression.java": "fa74ac40536b2f167f39a0552c7f9b445f52883dc3e2ec69d8f90e0e79c65790",
+    "src/main/java/com/teaql/ordertenantsubqueries/commerceplatform/CommercePlatformRequest.java": "a73665052ae7a22c246bb0ae77174f0141d379d7482d73b3ed1cedec9195809d",
+    "src/main/java/com/teaql/ordertenantsubqueries/customerorder/CustomerOrder.java": "cbc1bb60c3f50a828d11a4309c082257ba9d910969ad518965ea3fd12185499c",
+    "src/main/java/com/teaql/ordertenantsubqueries/customerorder/CustomerOrderChecker.java": "498efd8641a4122097e03d33cafa65d0e26e0a3acd4fc4dc86a8351602478c6e",
+    "src/main/java/com/teaql/ordertenantsubqueries/customerorder/CustomerOrderExpression.java": "ffec8c8c953c21447787a57bc95c726b549a2f66a69a032c329d222e42465c34",
+    "src/main/java/com/teaql/ordertenantsubqueries/customerorder/CustomerOrderListExpression.java": "5220b2dd742764d0bd3f1ede54d05d249ee2d07ac2395a286cfebcb32b0a68a9",
+    "src/main/java/com/teaql/ordertenantsubqueries/customerorder/CustomerOrderRequest.java": "057ce87b2c35629ccef2c38871831120fd63942cbe7ab15f50b6316c3aaa753d",
+    "src/main/java/com/teaql/ordertenantsubqueries/lineinspection/LineInspection.java": "e19c86cc6918016eed94d4679c981b061da7f132f2f8a867a0a24d715550770b",
+    "src/main/java/com/teaql/ordertenantsubqueries/lineinspection/LineInspectionChecker.java": "ba3eea5ccfa8a5aaf12772e424369d1cf7dbba8f7197865a9124dff3cfafaf1c",
+    "src/main/java/com/teaql/ordertenantsubqueries/lineinspection/LineInspectionExpression.java": "abca938a407d81d6ef7233988b154921a287cb402e92a448f5443be022a51772",
+    "src/main/java/com/teaql/ordertenantsubqueries/lineinspection/LineInspectionListExpression.java": "78f4fecc52f046821830ea29dda77cb062730ad125e7753dad3fc27a42f40fa8",
+    "src/main/java/com/teaql/ordertenantsubqueries/lineinspection/LineInspectionRequest.java": "ca4d3bef4e75f08c20d209cae2e2bcf420acf25d77fcaac8464fc5b27e84357e",
+    "src/main/java/com/teaql/ordertenantsubqueries/orderline/OrderLine.java": "2f1fb7a03e2547b10b5cfac15aae2d0a1c395f74dc88349ab5b839027dbeb52f",
+    "src/main/java/com/teaql/ordertenantsubqueries/orderline/OrderLineChecker.java": "b5237b9288c8ca53be51d6d37f6a19b4a8903969f37e11f1d6bfc6f3131f4037",
+    "src/main/java/com/teaql/ordertenantsubqueries/orderline/OrderLineExpression.java": "19d7a4e981917ae1857df54fc4969a444e20698615086af0d0cad9870db18b4e",
+    "src/main/java/com/teaql/ordertenantsubqueries/orderline/OrderLineListExpression.java": "c9a62602511dd04d1b170bf7dd56588dc768b1ad7ef016011b56036b2c598bb1",
+    "src/main/java/com/teaql/ordertenantsubqueries/orderline/OrderLineRequest.java": "f996de82d09f7f50c8ebdcaf495a0d0fb7b7196fa9af03edb694473ead3314e3",
+    "src/main/java/com/teaql/ordertenantsubqueries/sampledata/SampleDataService.java": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/main/resources/META-INF/services/io.teaql.core.meta.EntityMetaAssembler": "39a57585e770914adcf0bdc1fdc2d2591ca367bc8776ab56abed9bad739f0bf1"
+  },
+  "evaluation": {
+    "errors": 0,
+    "warnings": 5,
+    "suggestions": 0
+  },
+  "assist": {
+    "java-assist-query/customer_order": "74e38e8cca07ab482e8bb57eb35aed4495b7ecd49a9ff7c01949e774dddf183f",
+    "java-assist-query/customer_order.order_line_list": "8612d709dd01365eb3458549319bda7b02cb4b1b663854e5c9a028cf33590239",
+    "java-assist-query/order_line.line_inspection_list": "98a087a06f396988c164920eb301bfec6a14b8baf5c1345d9d9baa6a823ba589",
+    "java-assist-write/customer_order": "bbb601e0fff106441b15d86c27bcc235c9585a16f4356023a6a4419f34b9fab7"
+  },
+  "runtime": {
+    "version": "6.4.0",
+    "repository": "https://maven.teaql.io/repository/maven-releases/",
+    "provider": "teaql-sqlite",
+    "jdbc": "3.53.2.1",
+    "jdk": "21.0.6"
+  },
+  "scope": "Application-owned tenant filter, published runtime dependencies, fresh SQLite fixture"
+}

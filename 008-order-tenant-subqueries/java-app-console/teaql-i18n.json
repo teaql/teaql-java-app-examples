@@ -1,0 +1,118 @@
+{
+    "schema": "teaql.i18n/v1",
+    "defaultLocale": "en",
+    "locales": {
+        "de": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "ko": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "pt": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "zh-TW": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "fil": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "en": {
+            "vocabulary": {
+                "property.customerOrder.orderNumber": "Order Number",
+                "property.commercePlatform.name": "Name",
+                "property.lineInspection.version": "Version",
+                "property.commercePlatform.id": "Id",
+                "property.orderLine.version": "Version",
+                "property.lineInspection.id": "Id",
+                "property.orderLine.id": "Id",
+                "entity.lineInspection": "Line Inspection",
+                "property.lineInspection.commercePlatform": "Commerce Platform",
+                "entity.commercePlatform": "Commerce Platform",
+                "property.commercePlatform.tenantKey": "Tenant Key",
+                "entity.customerOrder": "Customer Order",
+                "property.lineInspection.orderLine": "Order Line",
+                "property.customerOrder.id": "Id",
+                "entity.orderLine": "Order Line",
+                "property.lineInspection.resultCode": "Result Code",
+                "property.orderLine.customerOrder": "Customer Order",
+                "property.orderLine.commercePlatform": "Commerce Platform",
+                "property.commercePlatform.version": "Version",
+                "property.customerOrder.commercePlatform": "Commerce Platform",
+                "property.customerOrder.version": "Version",
+                "property.orderLine.sku": "Sku"
+            },
+            "messages": {
+            }
+        },
+        "fr": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "zh-CN": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "es": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "ar": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "vi": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "th": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "uk": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "ja": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        },
+        "id": {
+            "vocabulary": {
+            },
+            "messages": {
+            }
+        }
+    }
+}
