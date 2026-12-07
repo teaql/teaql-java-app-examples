@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root name="order-tenant-subqueries" org="teaql" data_service="sqlite">
+  <commerce_platform name="Cedar" tenant_key="TENANT-A"/>
+  <customer_order order_number="PO-42" commerce_platform="commerce_platform()"/>
+  <order_line sku="PAPER-01" customer_order="customer_order()" commerce_platform="commerce_platform()"/>
+  <line_inspection result_code="CLEARED" order_line="order_line()" commerce_platform="commerce_platform()"/>
+</root>
